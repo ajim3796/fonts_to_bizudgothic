@@ -1,0 +1,27 @@
+{
+    "manifest_version": 3,
+    "name": "BIZ UDゴシックが見やすい",
+    "author": "ajim",
+    "description": "MSゴシックやメイリオ、游ゴシックをBIZ UDゴシックに置き換える拡張機能",
+    "version": "1.0.3",
+    "icons": {
+        "128": "icon-128.png"
+    },
+    "content_scripts": [
+        {
+            "css": [
+                "style.css"
+            ],
+            "all_frames": true,
+            "matches": [
+                "<all_urls>"
+            ]
+        }
+    ],
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "Font-to-BIZ-UD-Gothic@ajim",
+            "strict_min_version": "109.0"
+        }
+    }
+}

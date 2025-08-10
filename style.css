@@ -1,0 +1,1044 @@
+/* メイリオ */
+@font-face {
+    font-family: 'メイリオ';
+    font-weight: 100;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'メイリオ';
+    font-weight: 200;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'メイリオ';
+    font-weight: 300;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'メイリオ';
+    font-weight: 400;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'メイリオ';
+    font-weight: 500;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'メイリオ';
+    font-weight: 600;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'メイリオ';
+    font-weight: 700;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'メイリオ';
+    font-weight: 800;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'メイリオ';
+    font-weight: 900;
+    src: local('BIZ-UDGothicB');
+}
+
+/* Meiryo */
+@font-face {
+    font-family: 'Meiryo';
+    font-weight: 100;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Meiryo';
+    font-weight: 200;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Meiryo';
+    font-weight: 300;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Meiryo';
+    font-weight: 400;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Meiryo';
+    font-weight: 500;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Meiryo';
+    font-weight: 600;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Meiryo';
+    font-weight: 700;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'Meiryo';
+    font-weight: 800;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'Meiryo';
+    font-weight: 900;
+    src: local('BIZ-UDGothicB');
+}
+
+/* Meiryo UI */
+@font-face {
+    font-family: 'Meiryo UI';
+    font-weight: 100;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Meiryo UI';
+    font-weight: 200;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Meiryo UI';
+    font-weight: 300;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Meiryo UI';
+    font-weight: 400;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Meiryo UI';
+    font-weight: 500;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Meiryo UI';
+    font-weight: 600;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Meiryo UI';
+    font-weight: 700;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'Meiryo UI';
+    font-weight: 800;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'Meiryo UI';
+    font-weight: 900;
+    src: local('BIZ-UDGothicB');
+}
+
+/* 游ゴシック */
+@font-face {
+    font-family: '游ゴシック';
+    font-weight: 100;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: '游ゴシック';
+    font-weight: 200;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: '游ゴシック';
+    font-weight: 300;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: '游ゴシック';
+    font-weight: 400;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: '游ゴシック';
+    font-weight: 500;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: '游ゴシック';
+    font-weight: 600;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: '游ゴシック';
+    font-weight: 700;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: '游ゴシック';
+    font-weight: 800;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: '游ゴシック';
+    font-weight: 900;
+    src: local('BIZ-UDGothicB');
+}
+
+/* 游ゴシック Medium */
+@font-face {
+    font-family: '游ゴシック Medium';
+    font-weight: 100;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: '游ゴシック Medium';
+    font-weight: 200;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: '游ゴシック Medium';
+    font-weight: 300;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: '游ゴシック Medium';
+    font-weight: 400;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: '游ゴシック Medium';
+    font-weight: 500;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: '游ゴシック Medium';
+    font-weight: 600;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: '游ゴシック Medium';
+    font-weight: 700;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: '游ゴシック Medium';
+    font-weight: 800;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: '游ゴシック Medium';
+    font-weight: 900;
+    src: local('BIZ-UDGothicB');
+}
+
+/* 游ゴシック体 */
+@font-face {
+    font-family: '游ゴシック体';
+    font-weight: 100;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: '游ゴシック体';
+    font-weight: 200;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: '游ゴシック体';
+    font-weight: 300;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: '游ゴシック体';
+    font-weight: 400;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: '游ゴシック体';
+    font-weight: 500;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: '游ゴシック体';
+    font-weight: 600;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: '游ゴシック体';
+    font-weight: 700;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: '游ゴシック体';
+    font-weight: 800;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: '游ゴシック体';
+    font-weight: 900;
+    src: local('BIZ-UDGothicB');
+}
+
+/* Yu Gothic */
+@font-face {
+    font-family: 'Yu Gothic';
+    font-weight: 100;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Yu Gothic';
+    font-weight: 200;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Yu Gothic';
+    font-weight: 300;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Yu Gothic';
+    font-weight: 400;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Yu Gothic';
+    font-weight: 500;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Yu Gothic';
+    font-weight: 600;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Yu Gothic';
+    font-weight: 700;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'Yu Gothic';
+    font-weight: 800;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'Yu Gothic';
+    font-weight: 900;
+    src: local('BIZ-UDGothicB');
+}
+
+/* Yu Gothic Medium */
+@font-face {
+    font-family: 'Yu Gothic Medium';
+    font-weight: 100;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Yu Gothic Medium';
+    font-weight: 200;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Yu Gothic Medium';
+    font-weight: 300;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Yu Gothic Medium';
+    font-weight: 400;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Yu Gothic Medium';
+    font-weight: 500;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Yu Gothic Medium';
+    font-weight: 600;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Yu Gothic Medium';
+    font-weight: 700;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'Yu Gothic Medium';
+    font-weight: 800;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'Yu Gothic Medium';
+    font-weight: 900;
+    src: local('BIZ-UDGothicB');
+}
+
+/* Yu Gothic UI */
+@font-face {
+    font-family: 'Yu Gothic UI';
+    font-weight: 100;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Yu Gothic UI';
+    font-weight: 200;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Yu Gothic UI';
+    font-weight: 300;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Yu Gothic UI';
+    font-weight: 400;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Yu Gothic UI';
+    font-weight: 500;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Yu Gothic UI';
+    font-weight: 600;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Yu Gothic UI';
+    font-weight: 700;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'Yu Gothic UI';
+    font-weight: 800;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'Yu Gothic UI';
+    font-weight: 900;
+    src: local('BIZ-UDGothicB');
+}
+
+/* ＭＳ Ｐゴシック */
+@font-face {
+    font-family: 'ＭＳ Ｐゴシック';
+    font-weight: 100;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'ＭＳ Ｐゴシック';
+    font-weight: 200;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'ＭＳ Ｐゴシック';
+    font-weight: 300;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'ＭＳ Ｐゴシック';
+    font-weight: 400;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'ＭＳ Ｐゴシック';
+    font-weight: 500;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'ＭＳ Ｐゴシック';
+    font-weight: 600;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'ＭＳ Ｐゴシック';
+    font-weight: 700;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'ＭＳ Ｐゴシック';
+    font-weight: 800;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'ＭＳ Ｐゴシック';
+    font-weight: 900;
+    src: local('BIZ-UDGothicB');
+}
+
+/* MS PGothic */
+@font-face {
+    font-family: 'MS PGothic';
+    font-weight: 100;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'MS PGothic';
+    font-weight: 200;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'MS PGothic';
+    font-weight: 300;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'MS PGothic';
+    font-weight: 400;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'MS PGothic';
+    font-weight: 500;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'MS PGothic';
+    font-weight: 600;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'MS PGothic';
+    font-weight: 700;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'MS PGothic';
+    font-weight: 800;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'MS PGothic';
+    font-weight: 900;
+    src: local('BIZ-UDGothicB');
+}
+
+/* ＭＳ ゴシック */
+@font-face {
+    font-family: 'ＭＳ ゴシック';
+    font-weight: 100;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'ＭＳ ゴシック';
+    font-weight: 200;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'ＭＳ ゴシック';
+    font-weight: 300;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'ＭＳ ゴシック';
+    font-weight: 400;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'ＭＳ ゴシック';
+    font-weight: 500;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'ＭＳ ゴシック';
+    font-weight: 600;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'ＭＳ ゴシック';
+    font-weight: 700;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'ＭＳ ゴシック';
+    font-weight: 800;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'ＭＳ ゴシック';
+    font-weight: 900;
+    src: local('BIZ-UDGothicB');
+}
+
+/* MS Gothic */
+@font-face {
+    font-family: 'MS Gothic';
+    font-weight: 100;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'MS Gothic';
+    font-weight: 200;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'MS Gothic';
+    font-weight: 300;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'MS Gothic';
+    font-weight: 400;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'MS Gothic';
+    font-weight: 500;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'MS Gothic';
+    font-weight: 600;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'MS Gothic';
+    font-weight: 700;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'MS Gothic';
+    font-weight: 800;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'MS Gothic';
+    font-weight: 900;
+    src: local('BIZ-UDGothicB');
+}
+
+/* cwTeXHei */
+@font-face {
+    font-family: 'cwTeXHei';
+    font-weight: 100;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'cwTeXHei';
+    font-weight: 200;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'cwTeXHei';
+    font-weight: 300;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'cwTeXHei';
+    font-weight: 400;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'cwTeXHei';
+    font-weight: 500;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'cwTeXHei';
+    font-weight: 600;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'cwTeXHei';
+    font-weight: 700;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'cwTeXHei';
+    font-weight: 800;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'cwTeXHei';
+    font-weight: 900;
+    src: local('BIZ-UDGothicB');
+}
+
+/* Microsoft JhengHei */
+@font-face {
+    font-family: 'Microsoft JhengHei';
+    font-weight: 100;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Microsoft JhengHei';
+    font-weight: 200;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Microsoft JhengHei';
+    font-weight: 300;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Microsoft JhengHei';
+    font-weight: 400;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Microsoft JhengHei';
+    font-weight: 500;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Microsoft JhengHei';
+    font-weight: 600;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Microsoft JhengHei';
+    font-weight: 700;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'Microsoft JhengHei';
+    font-weight: 800;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'Microsoft JhengHei';
+    font-weight: 900;
+    src: local('BIZ-UDGothicB');
+}
+
+/* Microsoft JhengHei UI */
+@font-face {
+    font-family: 'Microsoft JhengHei UI';
+    font-weight: 100;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Microsoft JhengHei UI';
+    font-weight: 200;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Microsoft JhengHei UI';
+    font-weight: 300;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Microsoft JhengHei UI';
+    font-weight: 400;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Microsoft JhengHei UI';
+    font-weight: 500;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Microsoft JhengHei UI';
+    font-weight: 600;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Microsoft JhengHei UI';
+    font-weight: 700;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'Microsoft JhengHei UI';
+    font-weight: 800;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'Microsoft JhengHei UI';
+    font-weight: 900;
+    src: local('BIZ-UDGothicB');
+}
+
+/* Microsoft YaHei */
+@font-face {
+    font-family: 'Microsoft YaHei';
+    font-weight: 100;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Microsoft YaHei';
+    font-weight: 200;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Microsoft YaHei';
+    font-weight: 300;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Microsoft YaHei';
+    font-weight: 400;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Microsoft YaHei';
+    font-weight: 500;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Microsoft YaHei';
+    font-weight: 600;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Microsoft YaHei';
+    font-weight: 700;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'Microsoft YaHei';
+    font-weight: 800;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'Microsoft YaHei';
+    font-weight: 900;
+    src: local('BIZ-UDGothicB');
+}
+
+/* Microsoft YaHei UI */
+@font-face {
+    font-family: 'Microsoft YaHei UI';
+    font-weight: 100;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Microsoft YaHei UI';
+    font-weight: 200;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Microsoft YaHei UI';
+    font-weight: 300;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Microsoft YaHei UI';
+    font-weight: 400;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Microsoft YaHei UI';
+    font-weight: 500;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Microsoft YaHei UI';
+    font-weight: 600;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Microsoft YaHei UI';
+    font-weight: 700;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'Microsoft YaHei UI';
+    font-weight: 800;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'Microsoft YaHei UI';
+    font-weight: 900;
+    src: local('BIZ-UDGothicB');
+}
+
+/* Malgun Gothic */
+@font-face {
+    font-family: 'Malgun Gothic';
+    font-weight: 100;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Malgun Gothic';
+    font-weight: 200;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Malgun Gothic';
+    font-weight: 300;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Malgun Gothic';
+    font-weight: 400;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Malgun Gothic';
+    font-weight: 500;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Malgun Gothic';
+    font-weight: 600;
+    src: local('BIZ-UDGothicR');
+}
+
+@font-face {
+    font-family: 'Malgun Gothic';
+    font-weight: 700;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'Malgun Gothic';
+    font-weight: 800;
+    src: local('BIZ-UDGothicB');
+}
+
+@font-face {
+    font-family: 'Malgun Gothic';
+    font-weight: 900;
+    src: local('BIZ-UDGothicB');
+}
